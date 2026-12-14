@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c123v7yok5pd7"]
+
+[ext_resource type="Texture2D" uid="uid://chm0mxl82mbvq" path="res://sprite/john fixer.png" id="1_sul5r"]
+
+[node name="Game" type="Node2D" unique_id=394753122]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=967130648]
+offset_left = -138.0
+offset_top = -53.0
+offset_right = 1305.0
+offset_bottom = 719.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2126329657]
+position = Vector2(64.00003, 82.00003)
+scale = Vector2(0.215604, 0.20742345)
+texture = ExtResource("1_sul5r")
+
+[node name="Label" type="Label" parent="." unique_id=960276346]
+offset_left = 4.0
+offset_top = 159.0
+offset_right = 81.0
+offset_bottom = 182.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "John Fixer"

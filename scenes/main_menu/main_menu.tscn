@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bj6cmduxtxswe"]
+
+[ext_resource type="Texture2D" uid="uid://cfcm5looshxrb" path="res://sprite/newgamebutton.png" id="1_fsom3"]
+[ext_resource type="Script" uid="uid://cruxc8f8hvwn6" path="res://scenes/main_menu/main_menu.gd" id="1_ob46e"]
+[ext_resource type="Texture2D" uid="uid://0pyyb3usosrs" path="res://sprite/loadgamebutton.png" id="2_0ebjn"]
+[ext_resource type="PackedScene" uid="uid://ckpcjx773koyr" path="res://scenes/main_menu/slot_selection.tscn" id="2_uqeha"]
+
+[node name="MainMenu" type="Node2D" unique_id=250221941]
+script = ExtResource("1_ob46e")
+slot_selection_scene = ExtResource("2_uqeha")
+
+[node name="bg" type="ColorRect" parent="." unique_id=302155726]
+offset_left = -19.0
+offset_top = -27.0
+offset_right = 1175.0
+offset_bottom = 663.0
+
+[node name="city_life_text" type="Label" parent="." unique_id=1380291613]
+offset_left = 406.0
+offset_top = 21.0
+offset_right = 716.0
+offset_bottom = 131.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 80
+text = "City Life"
+
+[node name="new_game_button" type="TextureButton" parent="." unique_id=741926896]
+offset_left = 408.0
+offset_top = 151.0
+offset_right = 708.0
+offset_bottom = 276.0
+texture_normal = ExtResource("1_fsom3")
+
+[node name="load_game_button" type="TextureButton" parent="." unique_id=135362580]
+offset_left = 409.0
+offset_top = 310.0
+offset_right = 709.0
+offset_bottom = 435.0
+texture_normal = ExtResource("2_0ebjn")
+
+[connection signal="pressed" from="new_game_button" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="load_game_button" to="." method="_on_load_game_button_pressed"]
