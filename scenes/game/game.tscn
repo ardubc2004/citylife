@@ -1,24 +1,77 @@
 [gd_scene format=3 uid="uid://c123v7yok5pd7"]
 
+[ext_resource type="Script" uid="uid://c0g7uwasb7o5p" path="res://scenes/game/game.gd" id="1_0sr1o"]
 [ext_resource type="Texture2D" uid="uid://chm0mxl82mbvq" path="res://sprite/john fixer.png" id="1_sul5r"]
+[ext_resource type="PackedScene" uid="uid://blasaikrdi1ep" path="res://scenes/game/character.tscn" id="2_kelw5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_memwp"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Theme" id="Theme_memwp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjico"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 4
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ohr0n"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
 
 [node name="Game" type="Node2D" unique_id=394753122]
+script = ExtResource("1_0sr1o")
+character_scene = ExtResource("2_kelw5")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=967130648]
-offset_left = -138.0
-offset_top = -53.0
-offset_right = 1305.0
-offset_bottom = 719.0
+[node name="bg" type="PanelContainer" parent="." unique_id=1037928506]
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_memwp")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2126329657]
-position = Vector2(64.00003, 82.00003)
-scale = Vector2(0.215604, 0.20742345)
-texture = ExtResource("1_sul5r")
+[node name="sidebar" type="PanelContainer" parent="." unique_id=400378820]
+offset_right = 170.0
+offset_bottom = 648.0
+theme = SubResource("Theme_memwp")
+theme_override_styles/panel = SubResource("StyleBoxFlat_vjico")
 
-[node name="Label" type="Label" parent="." unique_id=960276346]
-offset_left = 4.0
-offset_top = 159.0
-offset_right = 81.0
-offset_bottom = 182.0
+[node name="VBoxContainer" type="VBoxContainer" parent="sidebar" unique_id=2018819830]
+layout_mode = 2
+
+[node name="player_container_vbox" type="VBoxContainer" parent="sidebar/VBoxContainer" unique_id=1989863008]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+
+[node name="player_name" type="Label" parent="sidebar/VBoxContainer/player_container_vbox" unique_id=960276346]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 10
+size_flags_stretch_ratio = 0.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "John Fixer"
+
+[node name="player_sprite" type="Sprite2D" parent="sidebar/VBoxContainer/player_container_vbox" unique_id=2126329657]
+position = Vector2(82.25001, 94.3026)
+scale = Vector2(0.24748324, 0.23809308)
+texture = ExtResource("1_sul5r")
+
+[node name="stats_container_vbox" type="VBoxContainer" parent="sidebar/VBoxContainer" unique_id=712235674]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="character_button" type="Button" parent="sidebar/VBoxContainer/stats_container_vbox" unique_id=1589308747]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_ohr0n")
+text = "Character"
+
+[connection signal="pressed" from="sidebar/VBoxContainer/stats_container_vbox/character_button" to="." method="_on_character_button_pressed"]

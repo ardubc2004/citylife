@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://blasaikrdi1ep"]
+
+[ext_resource type="Script" uid="uid://blhjs8e4usrrg" path="res://scenes/game/stats_container_vbox.gd" id="1_qhwh2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_memwp"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+
+[node name="Character" type="Node2D" unique_id=225658315]
+
+[node name="bounding_box" type="Control" parent="." unique_id=333738011]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="bg" type="PanelContainer" parent="." unique_id=193407583]
+offset_left = 150.0
+offset_top = 50.0
+offset_right = 1002.0
+offset_bottom = 598.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_memwp")
+
+[node name="stats_container_vbox" type="VBoxContainer" parent="bg" unique_id=86640490]
+layout_mode = 2
+script = ExtResource("1_qhwh2")
+
+[node name="fortitude_label" type="Label" parent="bg/stats_container_vbox" unique_id=1162703789 groups=["stat_labels"]]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Fortitude: 0"
+
+[node name="prudence_label" type="Label" parent="bg/stats_container_vbox" unique_id=1699414326 groups=["stat_labels"]]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Prudence: 0"
+
+[node name="temperance_label" type="Label" parent="bg/stats_container_vbox" unique_id=1253707335 groups=["stat_labels"]]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Temperance: 0"
+
+[node name="justice_label" type="Label" parent="bg/stats_container_vbox" unique_id=590556161 groups=["stat_labels"]]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Justice: 0"

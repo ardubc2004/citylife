@@ -3,7 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://cfcm5looshxrb" path="res://sprite/newgamebutton.png" id="1_fsom3"]
 [ext_resource type="Script" uid="uid://cruxc8f8hvwn6" path="res://scenes/main_menu/main_menu.gd" id="1_ob46e"]
 [ext_resource type="Texture2D" uid="uid://0pyyb3usosrs" path="res://sprite/loadgamebutton.png" id="2_0ebjn"]
-[ext_resource type="PackedScene" uid="uid://ckpcjx773koyr" path="res://scenes/main_menu/slot_selection.tscn" id="2_uqeha"]
+[ext_resource type="PackedScene" uid="uid://ckpcjx773koyr" path="res://scenes/main_menu/slot_selection/slot_selection.tscn" id="2_uqeha"]
+
 
 [node name="MainMenu" type="Node2D" unique_id=250221941]
 script = ExtResource("1_ob46e")

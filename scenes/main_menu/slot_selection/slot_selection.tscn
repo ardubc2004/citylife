@@ -1,14 +1,15 @@
 [gd_scene format=3 uid="uid://ckpcjx773koyr"]
 
-[ext_resource type="Script" uid="uid://qy5c5pm54hq8" path="res://scenes/main_menu/slot_selection.gd" id="1_c2rq8"]
+[ext_resource type="Script" uid="uid://qy5c5pm54hq8" path="res://scenes/main_menu/slot_selection/slot_selection.gd" id="1_c2rq8"]
 [ext_resource type="Texture2D" uid="uid://cfteuqncln8n5" path="res://sprite/slot1button.png" id="2_2i081"]
 [ext_resource type="PackedScene" uid="uid://c123v7yok5pd7" path="res://scenes/game/game.tscn" id="2_drq6d"]
 [ext_resource type="Texture2D" uid="uid://b27u6kahhdmij" path="res://sprite/slot2button.png" id="3_ufqbn"]
 [ext_resource type="Texture2D" uid="uid://cqaosj21qq7v4" path="res://sprite/slot3button.png" id="4_cjt2j"]
-[ext_resource type="Script" uid="uid://c7x0xcl1klhpo" path="res://scenes/main_menu/slot_1_button.gd" id="4_xxp7d"]
+[ext_resource type="Script" uid="uid://c7x0xcl1klhpo" path="res://scenes/main_menu/slot_selection/slot_1_button.gd" id="4_xxp7d"]
 [ext_resource type="Texture2D" uid="uid://cyl2a1l7go7w4" path="res://sprite/backbutton.png" id="5_drq6d"]
-[ext_resource type="Script" uid="uid://sea1d0ne06st" path="res://scenes/main_menu/slot_2_button.gd" id="6_0m64j"]
-[ext_resource type="Script" uid="uid://dfoatv78ewkoh" path="res://scenes/main_menu/slot_3_button.gd" id="8_8oopa"]
+[ext_resource type="Script" uid="uid://sea1d0ne06st" path="res://scenes/main_menu/slot_selection/slot_2_button.gd" id="6_0m64j"]
+[ext_resource type="Script" uid="uid://dfoatv78ewkoh" path="res://scenes/main_menu/slot_selection/slot_3_button.gd" id="8_8oopa"]
+
 
 [node name="SlotSelection" type="Node2D" unique_id=1249073649]
 script = ExtResource("1_c2rq8")
